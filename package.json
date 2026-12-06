@@ -35,7 +35,7 @@
     "resume-release": "run-s re-push-packages after-manual-push"
   },
   "devDependencies": {
-    "del": "^5.1.0",
+    "del": "^9.0.1",
     "dotnet-cli": "^1.6.0",
     "exec-step": "^0.18.0",
     "gulp-dotnet-cli": "^1.1.0",
@@ -46,6 +46,6 @@
     "typescript": "^5.2.2",
     "which": "^5.0.0",
     "yafs": "^1.51.0",
-    "zarro": "^2.0.12"
+    "zarro": "^2.7.0"
   }
 }
